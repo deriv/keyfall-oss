@@ -23,7 +23,7 @@ You need Docker (or Podman) and an MCP client such as Claude Code. No SSO is nee
 uses a pretend login for `alice@example.com`.
 
 ```bash
-git clone https://github.com/deriv-com/keyfall-oss && cd keyfall-oss/demo
+git clone https://github.com/deriv/keyfall-oss && cd keyfall-oss/demo
 echo "MCP_SIGNING_KEY=$(openssl rand -hex 32)" > .env    # once: a random key for this demo
 docker compose up --build
 ```
