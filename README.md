@@ -110,6 +110,11 @@ python -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/python -m pytest -q
 ```
 
+## Code of conduct
+
+Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md). Report conduct issues
+to [opensource-conduct@deriv.com](mailto:opensource-conduct@deriv.com).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
