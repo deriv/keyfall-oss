@@ -1,6 +1,6 @@
 # Security audit (pre-release)
 
-A review of Keyfall before it is published as `deriv-com/keyfall-oss`. It covers the code and the
+A review of Keyfall before it is published as `deriv/keyfall-oss`. It covers the code and the
 security claims in the docs, at commit `e0c0d94`. Fixes are in the commits that follow it. Each
 code fix comes with a test that fails without it; the dependency, CI and docs changes have no
 test. The security team's own review comes after this one.

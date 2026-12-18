@@ -23,7 +23,7 @@ You need Docker (or Podman) and an MCP client such as Claude Code. No SSO is nee
 uses a pretend login for `alice@example.com`.
 
 ```bash
-git clone https://github.com/deriv-com/keyfall-oss && cd keyfall-oss/demo
+git clone https://github.com/deriv/keyfall-oss && cd keyfall-oss/demo
 echo "MCP_SIGNING_KEY=$(openssl rand -hex 32)" > .env    # once: a random key for this demo
 docker compose up --build
 ```
@@ -109,6 +109,11 @@ against, [docs/security-audit.md](docs/security-audit.md) for the pre-release se
 python -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 .venv/bin/python -m pytest -q
 ```
+
+## Code of conduct
+
+Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md). Report conduct issues
+to [opensource-conduct@deriv.com](mailto:opensource-conduct@deriv.com).
 
 ## License
 

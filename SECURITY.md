@@ -7,7 +7,7 @@ This repo is reference code for authentication, so we take reports seriously.
 Please **do not open a public issue**. Report privately:
 
 1. **GitHub private security advisory** (preferred):
-   [Report a vulnerability](https://github.com/deriv-com/keyfall-oss/security/advisories/new) on `deriv-com/keyfall-oss`.
+   [Report a vulnerability](https://github.com/deriv/keyfall-oss/security/advisories/new) on `deriv/keyfall-oss`.
 2. **Email**: [security@deriv.com](mailto:security@deriv.com), naming the repository and the affected file.
 
 Include what you found, how to reproduce it, and the impact you expect.
